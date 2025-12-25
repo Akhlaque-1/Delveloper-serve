@@ -1,0 +1,91 @@
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: #f5f6fa;
+  transition: background 0.3s, color 0.3s;
+}
+
+.dark-mode {
+  background: #1c1c1e;
+  color: #f5f5f5;
+}
+
+.card {
+  border-radius: 16px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+  transition: transform 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+h3 {
+  color: #0d6efd;
+}
+
+.progress {
+  height: 28px;
+  border-radius: 12px;
+  overflow: hidden;
+  background: #e9ecef;
+}
+
+.progress-bar {
+  font-weight: bold;
+  transition: width 0.8s ease-in-out;
+  color: #fff;
+}
+
+#results, #questionCard {
+  animation: fadeIn 0.8s ease-in;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* Option hover */
+.form-check-label:hover {
+  background: #e7f1ff;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+/* Option selection animation */
+.form-check-input:checked + .form-check-label {
+  background: #0d6efd33;
+  border-radius: 8px;
+  padding: 4px 8px;
+  transition: background 0.3s, transform 0.2s;
+  transform: scale(1.03);
+}
+
+/* Button hover */
+button.btn-primary {
+  background: linear-gradient(90deg, #0d6efd, #6610f2);
+  border: none;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+button.btn-primary:hover {
+  transform: translateY(-3px) scale(1.02);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.25);
+}
+
+button.btn-outline-secondary {
+  border-color: #6c757d;
+  color: #6c757d;
+  transition: background 0.2s, color 0.2s;
+}
+
+button.btn-outline-secondary:hover {
+  background: #6c757d;
+  color: #fff;
+}
+
+/* Chart canvas animation */
+canvas {
+  transition: all 0.8s ease-in-out;
+}
